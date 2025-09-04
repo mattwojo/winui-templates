@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "winui-template-hamburger-nav-project (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "winui-template-hamburger-nav-project (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
